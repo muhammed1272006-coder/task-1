@@ -2,120 +2,125 @@
 <html lang="en">
 <head>
   <meta charset="UTF-8">
-  <title>Misr Travels</title>
-  <head>
-  <meta charset="UTF-8">
-  <title>Misr Travels</title>
+  <title>Doctor Appointment Form</title>
   <style>
-        body {
-      background: #10202f;
-      margin: 5px;
-      max-width: 960px;
+    body {
+      margin: 0;
+      font-family: "Times New Roman", serif;
+    }
+    .container {
+      display: flex;
+      justify-content: center;
+      gap: 20px;
+    }
+    .container img {
+      height: 630px;
+    }
+    .form-box {
+      width: 540px;
     }
     h1 {
-      color: #b8862b;
+      text-align: center;
+      margin: 30px 0 20px;
     }
-    p {
-      color: #b5b5b5;
-      font-size: 18px;
-    }
-    table {
-      width: 100%;
-      table-layout: fixed;
-      background: #3b5b8c;
-      border-collapse: collapse;
+    hr {
+      border: none;
+      border-top: 2px solid red;
     }
     td {
-      font-family: "Courier New", monospace;
-      font-size: 10px;
-      font-weight: bold;
-      font-style: italic;
-      color: #111;
-      padding: 0;
+      padding: 10px 5px;
     }
-    td:nth-child(odd) {
-      width: 28%;
+    td:first-child {
+      width: 100px;
     }
-    td:nth-child(even) {
-      width: 22%;
+    td:nth-child(2) {
+      white-space: nowrap;
     }
-    td img {
-      display: block;
-      width: 100%;
-      height: 142px;
-      object-fit: cover;
+    input[type="text"] {
+      width: 170px;
     }
-   
-      
+    textarea {
+      width: 310px;
+      height: 65px;
+    }
   </style>
-</head>
 </head>
 <body>
 
-  <h1>MISR TRAVELS</h1>
-  <p>this is our places for our clients this week we hope to be good for you</p>
+  <div class="container">
 
-  <table>
-    <tr>
-      <td>
-        this is the first place<br>
-        i hope to be good for you<br>
-        we have a good options for this amazing places<br>
-        it's at SHARM ELSHEKH<br>
-        you can stay there at 5 stars hotel<br>
-        with only 1000 LE
-      </td>
-      <td><img src="images/sharm.jpg" width="210"></td>
+    <img src="images/doctor.jpg" alt="Doctor">
 
-      <td>
-        this is forth place<br>
-        it is in ancient cairo<br>
-        we will take you for the visit this place<br>
-        for 6 hours to see all builds
-      </td>
-      <td><img src="images/cairo.jpg" width="210"></td>
-    </tr>
+    <div class="form-box">
+      <h1>Doctor Appointment Form</h1>
+      <hr>
 
-    <tr>
-      <td>
-        this is second place<br>
-        it is in giza<br>
-        we will take you for the visit this place<br>
-        for 6 hours to see all builds
-      </td>
-      <td><img src="images/giza.jpg" width="210"></td>
+      <form>
+        <table>
+          <tr>
+            <td>Appointment Date</td>
+            <td><input type="date"></td>
+          </tr>
 
-      <td>
-        this is third place<br>
-        it is in luxer<br>
-        we will take you for the visit this place<br>
-        for 6 days to see all builds<br>
-        and stay there in our 5 stars hotel<br>
-        for only 1500LE
-      </td>
-      <td><img src="images/luxor.jpg" width="210"></td>
-    </tr>
+          <tr>
+            <td>Appointment Time</td>
+            <td><input type="time"></td>
+          </tr>
 
-    <tr>
-      <td>
-        this is an amazing place<br>
-        it is in red sea<br>
-        we will take you for the visit this place<br>
-        for 6 hours<br>
-        for only 500LE
-      </td>
-      <td><img src="images/redsea.jpg" width="210"></td>
+          <tr>
+            <td>Name</td>
+            <td>
+              <input type="text" placeholder="First">
+              <input type="text" placeholder="Last">
+            </td>
+          </tr>
 
-      <td>
-        it is pyramids<br>
-        it is in Giza<br>
-        we will take you for the visit this place<br>
-        for 6 hours<br>
-        for only 500LE
-      </td>
-      <td><img src="images/pyramids.jpg" width="210"></td>
-    </tr>
-  </table>
+          <tr>
+            <td>Gender</td>
+            <td>
+              Male <input type="radio" name="gender" value="male">
+              Female <input type="radio" name="gender" value="female" checked>
+            </td>
+          </tr>
+
+          <tr>
+            <td>Phone</td>
+            <td><input type="text" placeholder="####"></td>
+          </tr>
+
+          <tr>
+            <td>Address</td>
+            <td>
+              <input type="text" placeholder="city">
+              <input type="text" placeholder="state">
+            </td>
+          </tr>
+
+          <tr>
+            <td>Your Query</td>
+            <td><textarea></textarea></td>
+          </tr>
+
+          <tr>
+            <td>Appointment Type</td>
+            <td>
+              Select which appointment type(s) you require<br>
+              <input type="checkbox" checked> Cervix checkup<br>
+              <input type="checkbox" checked> Heart checkup<br>
+              <input type="checkbox"> Eye check-up<br>
+              <input type="checkbox"> Hearing Test
+            </td>
+          </tr>
+
+          <tr>
+            <td></td>
+            <td><button type="submit">Send</button></td>
+          </tr>
+        </table>
+      </form>
+    </div>
+
+  </div>
 
 </body>
 </html>
